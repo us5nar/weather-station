@@ -21,3 +21,12 @@ MQ-135 AO ──[ R1 220k ]──┬──► NodeMCU A0
 47k / (220k + 47k) ≈ 0.176, so 5 V >> 0.88 V at A0 (less ten 1V)
 
 The MQ-135 heater draws roughly 150 mA
+
+BOM
+NodeMCU v2 / ESP8266
+BME280	I2C
+SDS011
+MQ-135
+R1 220k
+R2 47k
+
